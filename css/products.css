@@ -1,0 +1,45 @@
+.products-hero {
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)), url("../images/products/Untitled\ design\ \(20\).png");
+    background-size: cover;
+    background-position: center;
+    height: 320px;
+}
+
+.products-hero h1 {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+
+/* view more button */
+
+.btn-view-more-products {
+    background: var(--brand-purple);
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 40px;
+    font-weight: 600;
+}
+
+.btn-view-more-products:hover {
+    background: #1e1248;
+    color: #fff;
+}
+
+@media(max-width:992px) {
+    .products-hero h1 {
+        font-size: 36px;
+    }
+}
+
+@media(max-width:768px) {
+    .products-hero {
+        height: 260px;
+    }
+}
+
+@media(max-width:576px) {
+    .products-hero h1 {
+        font-size: 28px;
+    }
+}

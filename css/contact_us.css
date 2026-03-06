@@ -1,0 +1,32 @@
+.branches-section {
+    background: #f8f9fa;
+}
+
+.branch-card {
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.branch-card .accordion-button {
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--brand-purple);
+}
+
+.branch-card .accordion-button:not(.collapsed) {
+    background: var(--brand-purple);
+    color: #fff;
+}
+
+.branch-card .accordion-body {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.branch-card a {
+    color: var(--brand-orange);
+    font-weight: 600;
+    text-decoration: none;
+}
